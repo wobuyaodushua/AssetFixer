@@ -54,7 +54,7 @@ python app\main.py
 ## 打包为 Windows 绿色版
 
 ```powershell
-pyinstaller --noconfirm --clean build\AssetFixer.spec
+pyinstaller --noconfirm --clean AssetFixer.spec
 copy samples dist\AssetFixer\samples
 copy docs\使用说明_AssetFixer.md dist\AssetFixer\README.md
 ```
